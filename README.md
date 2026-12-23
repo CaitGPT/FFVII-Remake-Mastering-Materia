@@ -3,6 +3,9 @@
 When a Materia reaches its top level, a new level-1 copy of it is added to your inventory, as in the 1997 original. It is a port of
 our [Rebirth mod](https://github.com/CaitGPT/FFVII-Rebirth-Mastering-Materia).
 
+[Watch it in the game](https://www.youtube.com/watch?v=5E3UoQrBORQ) (3 minutes). Download it from
+[Nexus Mods](https://www.nexusmods.com/finalfantasy7remake/mods/2318) or [Releases](https://github.com/CaitGPT/FFVII-Remake-Mastering-Materia/releases).
+
 - **Two lines in the game's own message log**, in the game's text language: "Mastered Fire Materia." then "Fire Materia is born."
 - **Once per mastery.** The copy is added by the game's own item function, so it is an ordinary Materia in your save, and it stays
   there if you remove the mod.
@@ -12,6 +15,8 @@ our [Rebirth mod](https://github.com/CaitGPT/FFVII-Rebirth-Mastering-Materia).
 - **Left out:** summons and other Materia with a single level. 34 of the game's 54 Materia can give a copy.
 
 ## Install
+
+Video: [the installation, step by step](https://www.youtube.com/watch?v=5E3UoQrBORQ&t=116s).
 
 You need UE4SS 4.0.0 set up for Remake. If you already have it, go to step 4.
 
